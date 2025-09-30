@@ -1,0 +1,122 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Times New Roman", Times, serif;
+  background-color: #111111;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+.box {
+  border: 1px solid #1e1e1e;
+  border-radius: 20px;
+  background-color: #1e1e1e;
+  padding: 40px;
+}
+.avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  position: relative;
+  left: 32%;
+  right: 45%;
+}
+h1 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 15px;
+}
+.From {
+  color: #c6e200;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+.Information {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 25px;
+}
+.Link {
+  text-decoration: none; /* Bỏ dấu gạch dưới*/
+}
+.GitHub {
+  text-decoration: none;
+  color: #fff;
+  background-color: #2d2d2d;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+.GitHub:hover {
+  background-color: #c6e200;
+  color: #000;
+  cursor: pointer; /* Hiện con trỏ chuột khi hover vào button */
+}
+.Frontend {
+  text-decoration: none;
+  color: #fff;
+  background-color: #2d2d2d;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+.Frontend:hover {
+  background-color: #c6e200;
+  color: #000;
+  cursor: pointer; /* Hiện con trỏ chuột khi hover vào button */
+}
+.Linkedln {
+  text-decoration: none;
+  color: #fff;
+  background-color: #2d2d2d;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+.Linkedln:hover {
+  background-color: #c6e200;
+  color: #000;
+  cursor: pointer; /* Hiện con trỏ chuột khi hover vào button */
+}
+.Instagram {
+  text-decoration: none;
+  color: #fff;
+  background-color: #2d2d2d;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+.Instagram:hover {
+  background-color: #c6e200;
+  color: #000;
+  cursor: pointer; /* Hiện con trỏ chuột khi hover vào button */
+}
+.Twitter {
+  text-decoration: none;
+  color: #fff;
+  background-color: #2d2d2d;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+.Twitter:hover {
+  background-color: #c6e200;
+  color: #000;
+  cursor: pointer; /* Hiện con trỏ chuột khi hover vào button */
+}
